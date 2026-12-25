@@ -1,0 +1,111 @@
+{
+  "item": {
+    "id": "com.whitebearovo.dafuweng",
+    "restype": "quick_app",
+    "name": "金辉大富翁",
+    "description": "《金辉大富翁》是一款专为 Xiaomi Vela 穿戴设备打造的 3D 黑金奢华风大富翁快应用。游戏采用纯黑 OLED 质感视觉，融合 16 格立体宝石棋盘、天鹅绒罗盘台面、等距微缩建筑与 3D 金属按键，抬腕尽享精致桌游体验。支持 1v1 及 3 人智能 AI 对决，内置购地、三级建筑升级、同色 1.5 倍垄断租金、机会与命运卡、禁闭保释、自动变卖抵债与总资产结算，并配备自动存档、战绩统计及震动反馈。深度适配手环标准版、Pro 及圆屏手表，随时开启指尖大亨之旅！",
+    "preview": [
+      "media/preview_1_home.png",
+      "media/preview_2_board.png",
+      "media/preview_3_buy.png",
+      "media/preview_4_inspect.png",
+      "media/preview_5_rules.png",
+      "media/preview_6_map.png",
+      "media/preview_7_assets.png"
+    ],
+    "icon": "media/logo.webp",
+    "cover": "media/cover.png",
+    "author": [
+      {
+        "name": "mahirusaikou",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [],
+  "downloads": {
+    "xmrw5": {
+      "version": "1.0.0",
+      "file_name": "downloads/com.whitebearovo.dafuweng.release.1.0.0.rpk",
+      "versionCode": 1
+    },
+    "xmrw5xring": {
+      "version": "1.0.0",
+      "file_name": "downloads/com.whitebearovo.dafuweng.release.1.0.0.rpk",
+      "versionCode": 1
+    },
+    "xmrw6": {
+      "version": "1.0.0",
+      "file_name": "downloads/com.whitebearovo.dafuweng.release.1.0.0.rpk",
+      "versionCode": 1
+    },
+    "xmb10": {
+      "version": "1.0.0",
+      "file_name": "downloads/com.whitebearovo.dafuweng.release.1.0.0.rpk",
+      "versionCode": 1
+    },
+    "xmb10nfc": {
+      "version": "1.0.0",
+      "file_name": "downloads/com.whitebearovo.dafuweng.release.1.0.0.rpk",
+      "versionCode": 1
+    },
+    "xmb10p": {
+      "version": "1.0.0",
+      "file_name": "downloads/com.whitebearovo.dafuweng.release.1.0.0.rpk",
+      "versionCode": 1
+    },
+    "xmb11": {
+      "version": "1.0.0",
+      "file_name": "downloads/com.whitebearovo.dafuweng.release.1.0.0.rpk",
+      "versionCode": 1
+    },
+    "xmb11nfc": {
+      "version": "1.0.0",
+      "file_name": "downloads/com.whitebearovo.dafuweng.release.1.0.0.rpk",
+      "versionCode": 1
+    },
+    "xmb9": {
+      "version": "1.0.0",
+      "file_name": "downloads/com.whitebearovo.dafuweng.release.1.0.0.rpk",
+      "versionCode": 1
+    },
+    "xmb9p": {
+      "version": "1.0.0",
+      "file_name": "downloads/com.whitebearovo.dafuweng.release.1.0.0.rpk",
+      "versionCode": 1
+    },
+    "xmws3": {
+      "version": "1.0.0",
+      "file_name": "downloads/com.whitebearovo.dafuweng.release.1.0.0.rpk",
+      "versionCode": 1
+    },
+    "xmws4xring": {
+      "version": "1.0.0",
+      "file_name": "downloads/com.whitebearovo.dafuweng.release.1.0.0.rpk",
+      "versionCode": 1
+    },
+    "xmws441": {
+      "version": "1.0.0",
+      "file_name": "downloads/com.whitebearovo.dafuweng.release.1.0.0.rpk",
+      "versionCode": 1
+    },
+    "xmws4": {
+      "version": "1.0.0",
+      "file_name": "downloads/com.whitebearovo.dafuweng.release.1.0.0.rpk",
+      "versionCode": 1
+    },
+    "xmws541": {
+      "version": "1.0.0",
+      "file_name": "downloads/com.whitebearovo.dafuweng.release.1.0.0.rpk",
+      "versionCode": 1
+    },
+    "xmws5": {
+      "version": "1.0.0",
+      "file_name": "downloads/com.whitebearovo.dafuweng.release.1.0.0.rpk",
+      "versionCode": 1
+    }
+  },
+  "ext": {
+    "enableAstroBoxCreatorFeatures": true
+  }
+}
